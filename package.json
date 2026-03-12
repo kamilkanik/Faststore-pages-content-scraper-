@@ -1,0 +1,9 @@
+{
+  "name": "vtex-landing-page-scraper",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "start:sync": "node src/index.js --sync-synerise"
+  }
+}
